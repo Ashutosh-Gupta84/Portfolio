@@ -9,7 +9,7 @@ My personal portfolio and resume site: experience, projects with screenshots, sk
 - Responsive layout for phone, tablet and desktop
 - Light and dark theme (follows the system setting, with a toggle that is remembered)
 - Project cards with screenshots, tech stack and links, filterable by Java, Python, Android and Data
-- **Save resume as PDF:** the print stylesheet turns the page into a clean resume
+- **Download resume:** a one-page PDF; printing the page also gives a clean version
 - Accessible: skip link, keyboard focus styles, reduced-motion support
 - No framework or build step: plain HTML, CSS and a small JavaScript file
 

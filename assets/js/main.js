@@ -19,7 +19,6 @@
   });
   syncThemeButton();
 
-  document.getElementById("print").addEventListener("click", function () { window.print(); });
   document.getElementById("year").textContent = new Date().getFullYear();
 
   // Project filter
